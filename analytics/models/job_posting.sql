@@ -15,5 +15,5 @@ select
 	search_term,
 	search_location
 	
-    FROM '../data/raw/raw_job_postings_*.parquet'
+    FROM {{source('raw', 'job_posting')}}
 where error is null ;
