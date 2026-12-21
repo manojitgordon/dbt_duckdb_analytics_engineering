@@ -14,7 +14,7 @@ remote as (
     group by 1
 )
 select month,total_postings,remote_postings,
-round(100* remote_postings::decimal/total_postings::decimal,1) as remote_ratio
+round(100* remote_postings::decimal/total_postings::decimal,1) as remote_pct
 from totals
 join remote using (month)
 order by month;
