@@ -1,6 +1,7 @@
 # Automated Job Postings Pipeline (v1) - dbt + DuckDB
 
-![dbt pipeline] (img/dbt_pipeline.png)
+
+![dbt_pipeline](img/dbt_pipeline.png) 
 
 A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republished automatically on every push.
 
@@ -12,8 +13,7 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 
 | What I Built | How I Implemented | Where to Look |
 |---|---|---|
-| **dbt pipeline** | sources → cleaned model → insight marts | `analytics/models/` |
-(analytics/models/)
+| **dbt pipeline** | sources → cleaned model → insight marts | `analytics/models/` |(analytics/models/)
 | **Data tests** | `unique` / `not_null` on every mart grain | `schema.yml` |(analytics/models/schema.yml)
 | **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://manojitgordon.github.io/dbt_duckdb_analytics_engineering/) |
 | **Public CI** | build + test + publish on every push | [Actions workflow](https://github.com/manojitgordon/dbt_duckdb_analytics_engineering/blob/main/.github/workflows/dbt_build.yml) |
